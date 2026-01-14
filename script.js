@@ -15,7 +15,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Scroll Reveal Animation (Simple version)
+// Scroll Reveal Animation 
 const revealElements = document.querySelectorAll('.project-card, .profile-card, .skill-badge, .about-content');
 
 const revealOnScroll = () => {
